@@ -1,0 +1,8 @@
+.foodInput {
+    width: 350px;
+    margin-left: 5%;
+    margin-bottom: 5px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
